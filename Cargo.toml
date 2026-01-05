@@ -1,0 +1,10 @@
+[package]
+name = "xkcd-cmd"
+version = "0.1.0"
+edition = "2024"
+
+[dependencies]
+clap = { version = "4.5.54", features = ["derive"] }
+reqwest = { version = "0.12", features = ["json"] }
+scraper = "0.25.0"
+tokio = { version = "1", features = ["full"] }
