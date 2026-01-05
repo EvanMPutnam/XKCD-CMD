@@ -9,7 +9,6 @@ const PREV_BUTTON_SELECTOR: &str = "a[rel=\"prev\"]";
 #[derive(Parser, Debug)]
 #[command(author = "Evan Putnam", version, about = "XKCD comic downloader")]
 pub struct Args {
-    /// Print line numbers
     #[arg(short, long)]
     export_all: bool,
 
